@@ -1,0 +1,15 @@
+{
+  "name": "me-app-prep",
+  "version": "1.0.0",
+  "description": "Meal prep app",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "author": "Juan Jose Barrera",
+  "license": "ISC",
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.0",
+    "parcel": "^2.16.0"
+  }
+}
