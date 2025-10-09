@@ -34,6 +34,8 @@
           </button>
         </form>
 
+        <canvas id="gradient-canvas"></canvas>
+
         <nav class="nav">
           <ul class="nav__list">
             <li class="nav__item">
@@ -86,6 +88,8 @@
 
       <div class="search-results">
         <ul class="results">
+          <img class="meal" src="src/img/pet.png" alt="" />
+
           <!-- 
           <li class="preview">
             <a class="preview__link preview__link--active" href="#23456">
@@ -136,11 +140,40 @@
       <div class="recipe">
         <div class="message">
           <div>
-            <svg>
-              <use href="src/img/icons.svg#icon-smile"></use>
-            </svg>
+            <h1>What Is Meal Prep?</h1>
+            <p class="subtitle">
+              Meal prep is the smart way to plan, cook, and portion your meals
+              ahead of time — so you can eat healthy, save time, and stress less
+              during your week.
+            </p>
+
+            <h3>How It Works</h3>
+            <ul>
+              <li>
+                🍚 <strong>Plan:</strong> Choose your meals for the next few
+                days.
+              </li>
+              <li>
+                🍳 <strong>Cook:</strong> Prepare everything in one cooking
+                session.
+              </li>
+              <li>
+                🥡 <strong>Store:</strong> Keep meals in containers, ready to
+                grab.
+              </li>
+              <li>
+                ⏱️ <strong>Enjoy:</strong> Heat, eat, and enjoy your extra free
+                time!
+              </li>
+            </ul>
+
+            <h3>Example</h3>
+            <p>
+              Cook chicken, rice, and vegetables on Sunday. Portion them into
+              containers and enjoy <strong>ready-to-eat</strong> lunches all
+              week long.
+            </p>
           </div>
-          <p>Start by searching for a recipe or an ingredient. Have fun!</p>
         </div>
 
         <!-- <div class="spinner">
@@ -149,14 +182,7 @@
           </svg>
         </div> -->
 
-        <!-- <div class="error">
-            <div>
-              <svg>
-                <use href="src/img/icons.svg#icon-alert-triangle"></use>
-              </svg>
-            </div>
-            <p>No recipes found for your query. Please try again!</p>
-          </div> -->
+        <!--  -->
 
         <!--
         <figure class="recipe__fig">
@@ -328,5 +354,6 @@
         </button>
       </form>
     </div>
+    <script src="src/js/gradient.js"></script>
   </body>
 </html>

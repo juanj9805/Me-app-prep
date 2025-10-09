@@ -20,7 +20,6 @@ html {
 
 body {
   color: #615551;
-  background-image: linear-gradient(to bottom right, #ccd551, #ccd551);
   background-repeat: no-repeat;
   background-size: cover;
   min-height: calc(100vh - 8vw);
@@ -29,13 +28,27 @@ body {
   line-height: 1.6;
 }
 
+#gradient-canvas {
+  z-index: -1;
+  --gradient-color-1: #8cac1e;
+  --gradient-color-2: #ccd551;
+  --gradient-color-3: #96bd17;
+  --gradient-color-4: #c2cc33;
+  width: 200%;
+  height: 1000px;
+  position: absolute;
+  top: -600px;
+  left: -50%;
+  transform: rotate(-10deg);
+}
+
 .container {
   background-color: #fff;
   border-radius: 9px;
   grid-template: "head head" 10rem
                  "list recipe" minmax(100rem, auto)
                  / 1fr 2fr;
-  max-width: 120rem;
+  max-width: 130rem;
   min-height: 117rem;
   margin: 4vw auto;
   display: grid;
@@ -230,9 +243,15 @@ body {
 }
 
 .message, .error {
-  max-width: 40rem;
+  flex-direction: column;
+  align-items: center;
+  max-width: 100%;
+  height: 100vh;
   margin: 0 auto;
-  padding: 5rem 4rem;
+  padding: 5rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  line-height: 1.5;
   display: flex;
 }
 
@@ -243,11 +262,21 @@ body {
   transform: translateY(-.3rem);
 }
 
+.message h1, .message h2, .message h3, .error h1, .error h2, .error h3 {
+  color: #8cac1e;
+  margin: 33px 0;
+  font-size: xx-large;
+  font-weight: 700;
+}
+
 .message p, .error p {
-  margin-left: 1.5rem;
   font-size: 1.8rem;
   font-weight: 600;
   line-height: 1.5;
+}
+
+.message ul {
+  list-style: none;
 }
 
 .header {
@@ -423,7 +452,6 @@ body {
 .preview__fig:before {
   content: "";
   opacity: .4;
-  background-image: linear-gradient(to bottom right, #ccd551, #ccd551);
   width: 100%;
   height: 100%;
   display: block;
@@ -496,6 +524,13 @@ body {
   list-style: none;
 }
 
+.results .meal {
+  width: 80%;
+  height: 80vh;
+  margin: 0 auto;
+  display: flex;
+}
+
 .pagination {
   margin-top: auto;
   padding: 0 3.5rem;
@@ -539,7 +574,6 @@ body {
 .recipe__fig:before {
   content: "";
   opacity: .6;
-  background-image: linear-gradient(to bottom right, #ccd551, #ccd551);
   width: 100%;
   height: 100%;
   display: block;

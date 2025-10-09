@@ -42,14 +42,28 @@ body {
   font-weight: 400;
   line-height: 1.6;
   color: $color-grey-dark-1;
-  background-image: $gradient;
+  // background-image: $gradient;
   background-size: cover;
   background-repeat: no-repeat;
   min-height: calc(100vh - 2 * 4vw);
 }
 
+#gradient-canvas {
+  width: 200%;
+  height: 1000px;
+  transform: rotate(-10deg);
+  position: absolute;
+  top: -600px;
+  left: -50%;
+  z-index: -1;
+  --gradient-color-1: #8cac1e;
+  --gradient-color-2: #ccd551;
+  --gradient-color-3: #96bd17;
+  --gradient-color-4: #c2cc33;
+}
+
 .container {
-  max-width: 120rem;
+  max-width: 130rem;
   min-height: 117rem;
   margin: 4vw auto;
   background-color: #fff;
